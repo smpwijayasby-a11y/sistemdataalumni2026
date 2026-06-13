@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Embedded Content</title>
+</head>
+<body>
+  <iframe 
+    src="https://https://script.google.com/macros/s/AKfycbz2jqPLU6RDKLoFqTYwBX6chECg2T9T5YesX0xkoW2fZispDCxOPB7I4SXl3bI9lTpwcQ/exec"
+    width="100%"
+    height="100%"
+    allowfullscreen="true"
+    style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; border: none;">
+  </iframe>
+
+  <script>
+    window.onload = function() {
+      document.querySelector('iframe')
+        .requestFullscreen()
+        .catch((err) => {
+          console.error('Error attempting to enable full-screen mode:', err.message);
+        });
+    };
+  </script>
+</body>
+</html>
